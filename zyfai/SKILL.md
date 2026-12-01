@@ -1,6 +1,6 @@
 ---
 name: zyfai
-description: Earn yield on any Ethereum wallet on Base, Arbitrum, and Plasma. Use when a user wants passive DeFi yield on their funds. Deploys a non-custodial deterministic subaccount (Safe) linked to their EOA, enables automated yield optimization, and lets them deposit/withdraw anytime.
+description: Earn yield on any Ethereum wallet on Base, Arbitrum, and Ethereum. Use when a user wants passive DeFi yield on their funds. Deploys a non-custodial deterministic subaccount (Safe) linked to their EOA, enables automated yield optimization, and lets them deposit/withdraw anytime.
 ---
 
 # Zyfai — Yield for Any Wallet
@@ -84,7 +84,7 @@ Content-Type: application/json
 |----------|-------|
 | Arbitrum | 42161 |
 | Base     | 8453  |
-| Plasma   | 9745  |
+| Ethereum | 1     |
 
 ## Important: Always Use EOA Address
 
